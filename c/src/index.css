@@ -1,0 +1,11 @@
+div{
+    font-family: sans-serif;
+}
+.ter{
+    align-items: center;
+    align-self: center;
+    align-content: center;
+    justify-self: center;
+    justify-content: center;
+    justify-items: center;
+}
